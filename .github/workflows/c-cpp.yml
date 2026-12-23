@@ -83,7 +83,7 @@ jobs:
 
     - name: Archive artifacts
       if: ${{ failure() }}
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v6
       with:
         name: make_check_logs
         path: |
